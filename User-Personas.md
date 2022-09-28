@@ -7,11 +7,17 @@
 ## Key Facts
 
 Name: Jeff Garland
+
 Age: 36
+
 Job: Full Stack Developer
+
 Education: BS in Computer Science, 14 years industry experience
+
 Family: Married with 2 kids (Ages 5 and 7)
+
 Hobbies/Interests: Programming, Stock Trading, and Learning about Finances
+
 Location: Vancouver, BC, Canada
 
 ## Day in the Life
