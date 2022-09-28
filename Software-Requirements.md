@@ -13,3 +13,7 @@ Features
 * System accounts for future user investment
 
 Software Requirements
+* TODO- Programability
+* TODO- Base System Modules
+* TODO- Usability/User Interaction
+* TODO- Security/Architecture
