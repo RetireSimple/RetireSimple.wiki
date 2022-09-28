@@ -1,7 +1,51 @@
 # Persona 1: Common User (Planning for Retirement)
 
-
 # Persona 2: Common User (Already Retired)
 
-
 # Persona 3: Programmer
+
+## Name
+
+Jeff Garland
+
+## Key Facts
+
+Age: 36
+
+Job: Full Stack Developer
+
+Education: BS in Computer Science, 14 years industry experience
+
+Family: Married with 2 kids (Ages 5 and 7)
+
+Hobbies/Interests: Programming, Stock Trading, and Learning about Finances
+
+Location: Vancouver, BC, Canada
+
+## Day in the Life
+
+Jeff wakes up around 7am each morning to get ready for the day and, then heads to his home office for his remote work job at Consumer Softproducts Oy around 8am. He often has a flexible schedule regarding what intervals and times he does his work, but usually Jeff chooses to work a standard 8-hr day and usually finished work around 4pm. By the time he is finished with work, his kids will have arrived back home from school, so he spends time with them until 5pm when he helps his wife make dinner. After having dinner with his family, he usually checks the news related to the current economic climate, and often checks his short-term, long-term, and retirement investments to see how his investments are doing. If Jeff had an idea for a project, he would spend a couple of hours working on it before going to bed around 10pm.
+
+## Goals
+
+### Life Goals
+
+- Jeff wants to be able to retire around Age 65 with enough money to live comfortably for the rest of his life.
+- Jeff wants to be able to get more information related to big decisions affecting his life and family
+
+### End Goals
+
+- Jeff wants to continuously improve his programming skills and knowledge of personal finance
+- Jeff wants an easy to model and project the future performance of his portfolios
+- Jeff wants to see the algorithms and calculations behind the analysis of his investments
+
+### Experience Goals
+
+- Jeff wants to be able to easily and quickly see the performance of his investments
+- Jeff wants to be able to alter the parameters of the analysis to see how it affects the performance of his investments
+
+## Fears
+
+- Jeff does not want to waste time on a product that does not work or is not easy to use
+- Jeff does not want to make risky moves with his investments that could potentially cause him to lose money
+- Jeff is concerned that the product will sell his data to third parties to target advertisements towards him.
