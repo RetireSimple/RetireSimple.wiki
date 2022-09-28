@@ -1,8 +1,8 @@
 TODO Add as completed 
 
-#USE CASE
+# USE CASE
 
-##Use Case: User add new Investment type
+## Use Case: User add new Investment type
 
 Actor: User
 
