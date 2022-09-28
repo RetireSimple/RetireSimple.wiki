@@ -17,12 +17,12 @@ James wakes up at around 6:30 am to get ready for the day. He drives 15 minutes 
 * Wants to enjoy life
 * Wants to enjoy in the fruit of his labor
 ### End Goals
-*Wants to save up enough money for retirement
-*Wants to get an accurate depiction of what his retirement could look like
-*Wants to see his kids grow up
+* Wants to save up enough money for retirement
+* Wants to get an accurate depiction of what his retirement could look like
+* Wants to see his kids grow up
 ### Experience Goals
-*Wants to feel that his work has meaning
+* Wants to feel that his work has meaning
 ## Fears
-*Is worried that he won't be able to retire comfortably
-*Is worried that he will continue working for a lot longer than expected
-*Is scared that work will consume his life
+* Is worried that he won't be able to retire comfortably
+* Is worried that he will continue working for a lot longer than expected
+* Is scared that work will consume his life
