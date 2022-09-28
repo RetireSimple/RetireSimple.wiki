@@ -1,4 +1,4 @@
-# Name 
+## Name 
 James Johnson 
 # Key Facts 
 # Day in the Life
