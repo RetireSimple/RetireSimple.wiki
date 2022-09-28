@@ -29,6 +29,39 @@ James wakes up at around 6:30 am to get ready for the day. He drives 15 minutes 
 * Is scared that work will consume his life
 
 # Persona 2: Common User (Already Retired)
+## Key Facts
+Name: Michael Strategas 
+
+Age: 75
+
+Job: Retired 
+
+Children: 3 Daughters(Married) and 5 Grandchildren
+
+Relationship: Married
+
+Education: Bachelor of Science
+
+## Day in the Life
+Michael gets up late, around 9 am with his wife. He spends most of his day in his living room and kitchen at home. After a late breakfast at 10am he checks his stock portfolio using various mobile applications. Reading up on the news and checking stocks takes about 2 hours. That is when Michael eats lunch with his family. Throughout the remainder of the day, he will rotate between things like eating, shopping, and personal hobbies. Michael loves gardening and will often be told to come back inside at 6 pm. Michael finishes his day by calling family members and watching the news on his television. He goes to bed at 10 pm.
+
+## Goals
+### Life Goals
+* Wants to spend time with family
+* Wants to focus on hobbies
+
+### End Goals
+* Wants to know if he can continue his leisurely lifestyle
+* Wants his assets to be secure
+
+### Experience Goals
+* Wants to feel included in friend and family events
+* Does not want to be a burden on family
+
+## Fears
+* Will have to ask his kids for money
+* Not meeting basic financial needs
+* Outliving his savings
 
 # Persona 3: Programmer
 
