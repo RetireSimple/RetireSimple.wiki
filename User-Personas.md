@@ -84,6 +84,12 @@ Michael gets up late, around 9 am with his wife. He spends most of his day in hi
 * Not meeting basic financial needs
 * Outliving his savings
 
+## User Stories
+* As a customer, I want to be able to add and remove investment types to my portfolio so the application can better analyze my investments.
+* As a customer, I want the option to choose between a variety of the most up-to-date analysis methods.
+* As a customer, I want to be able to easily compare portfolios against one another.
+* As a customer, I want to be able to manually set large transactions and retirement time frames.
+
 # Persona 3: Programmer
 
 ## Key Facts
@@ -94,7 +100,7 @@ Age: 36
 
 Job: Full Stack Developer
 
-Education: BS in Computer Science, 14 years industry experience
+Education: BS in Computer Science, 14 years of industry experience
 
 Family: Married with 2 kids (Ages 5 and 7)
 
@@ -104,7 +110,7 @@ Location: Vancouver, BC, Canada
 
 ## Day in the Life
 
-Jeff wakes up around 7am each morning to get ready for the day and, then heads to his home office for his remote work job at Consumer Softproducts Oy around 8am. He often has a flexible schedule regarding what intervals and times he does his work, but usually Jeff chooses to work a standard 8-hr day and usually finished work around 4pm. By the time he is finished with work, his kids will have arrived back home from school, so he spends time with them until 5pm when he helps his wife make dinner. After having dinner with his family, he usually checks the news related to the current economic climate, and often checks his short-term, long-term, and retirement investments to see how his investments are doing. If Jeff had an idea for a project, he would spend a couple of hours working on it before going to bed around 10pm.
+Jeff wakes up around 7 am each morning to get ready for the day and, then heads to his home office for his remote work job at Consumer Soft products Oy around 8 am. He often has a flexible schedule regarding what intervals and times he does his work, but usually, Jeff chooses to work a standard 8-hr day and usually finished work around 4 pm. By the time he is finished with work, his kids will have arrived back home from school, so he spends time with them until 5 pm when he helps his wife make dinner. After having dinner with his family, he usually checks the news related to the current economic climate and often checks his short-term, long-term, and retirement investments to see how his investments are doing. If Jeff had an idea for a project, he would spend a couple of hours working on it before going to bed around 10 pm.
 
 ## Goals
 
@@ -116,7 +122,7 @@ Jeff wakes up around 7am each morning to get ready for the day and, then heads t
 ### End Goals
 
 * Jeff wants to continuously improve his programming skills and knowledge of personal finance
-* Jeff wants an easy to model and project the future performance of his portfolios
+* Jeff wants an easy-to model and project the future performance of his portfolios
 * Jeff wants to see the algorithms and calculations behind the analysis of his investments
 
 ### Experience Goals
@@ -128,11 +134,11 @@ Jeff wakes up around 7am each morning to get ready for the day and, then heads t
 
 * Jeff does not want to waste time on a product that does not work or is not easy to use
 * Jeff does not want to make risky moves with his investments that could potentially cause him to lose money
-* Jeff is concerned that the product will sell his data to third parties to target advertisements towards him.
+* Jeff is concerned that the product will sell his data to third parties to target advertisements toward him.
 
 ## User Stories
 
 * As a programmer, I want to add support for new investment types so that I can use the application to more thoroughly analyze my investments.
-* As a programmer, I want to add support for new analysis methods so that I can get more choice in my analysis.
+* As a programmer, I want to add support for new analysis methods so that I can get more choices in my analysis.
 * As a programmer, I want to be able to alter existing algorithms so that I can finely customize the analysis to my needs.
-* As a programmer, I want to be able to remove existing algorithms or investments so that I can remove algorithms/investment that I do not need or are outdated.
+* As a programmer, I want to be able to remove existing algorithms or investments so that I can remove algorithms/investments that I do not need or are outdated.
