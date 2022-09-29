@@ -1,40 +1,55 @@
 # Persona 1: Common User (Planning for Retirement)
+
 ## Key Facts
-Name: James Johnson 
+
+Name: James Johnson
 
 Age: 55
 
-Job: Professor 
+Job: Professor
 
 Children: Has 2 kids that are in college
 
 Relationship: Married
 
 Education: PHD/Doctorate
+
 ## Day in the Life
-James wakes up at around 6:30 am to get ready for the day. He drives 15 minutes to campus. He teaches 3 to 4 classes a day, depending on the semester. After his first two early classes, he goes to take a lunch break. Afterwards, he preps for his afternoon classes and then proceeds to teach them. By 4 pm he is typically done with his day. However, he goes to his office for anywhere between an hour to 2 hours to plan his following days and help students with any questions they may have. Afterwards, he goes home to eat dinner. If the kids come home, he eats dinner with them, if not, he takes the time to call them and see how their day went. If he has any planning left to do, he finishes it before he looks into the possibility of retiring. James then spends around half an hour going over his financial records so see how 
+
+James wakes up at around 6:30 am to get ready for the day. He drives 15 minutes to campus. He teaches 3 to 4 classes a day, depending on the semester. After his first two early classes, he goes to take a lunch break. Afterwards, he preps for his afternoon classes and then proceeds to teach them. By 4 pm he is typically done with his day. However, he goes to his office for anywhere between an hour to 2 hours to plan his following days and help students with any questions they may have. Afterwards, he goes home to eat dinner. If the kids come home, he eats dinner with them, if not, he takes the time to call them and see how their day went. If he has any planning left to do, he finishes it before he looks into the possibility of retiring. James then spends around half an hour going over his financial records so see how
+
 ## Goals
+
 ### Life Goals
+
 * Wants to enjoy life
 * Wants to enjoy in the fruit of his labor
+
 ### End Goals
+
 * Wants to save up enough money for retirement
 * Wants to get an accurate depiction of what his retirement could look like
 * Wants to see his kids grow up
+
 ### Experience Goals
+
 * Wants to feel that his work has meaning
+
 ## Fears
+
 * Is worried that he won't be able to retire comfortably
 * Is worried that he will continue working for a lot longer than expected
 * Is scared that work will consume his life
 
 # Persona 2: Common User (Already Retired)
+
 ## Key Facts
-Name: Michael Strategas 
+
+Name: Michael Strategas
 
 Age: 75
 
-Job: Retired 
+Job: Retired
 
 Children: 3 Daughters(Married) and 5 Grandchildren
 
@@ -43,22 +58,28 @@ Relationship: Married
 Education: Bachelor of Science
 
 ## Day in the Life
+
 Michael gets up late, around 9 am with his wife. He spends most of his day in his living room and kitchen at home. After a late breakfast at 10am he checks his stock portfolio using various mobile applications. Reading up on the news and checking stocks takes about 2 hours. That is when Michael eats lunch with his family. Throughout the remainder of the day, he will rotate between things like eating, shopping, and personal hobbies. Michael loves gardening and will often be told to come back inside at 6 pm. Michael finishes his day by calling family members and watching the news on his television. He goes to bed at 10 pm.
 
 ## Goals
+
 ### Life Goals
+
 * Wants to spend time with family
 * Wants to focus on hobbies
 
 ### End Goals
+
 * Wants to know if he can continue his leisurely lifestyle
 * Wants his assets to be secure
 
 ### Experience Goals
+
 * Wants to feel included in friend and family events
 * Does not want to be a burden on family
 
 ## Fears
+
 * Will have to ask his kids for money
 * Not meeting basic financial needs
 * Outliving his savings
@@ -89,22 +110,29 @@ Jeff wakes up around 7am each morning to get ready for the day and, then heads t
 
 ### Life Goals
 
-- Jeff wants to be able to retire around Age 65 with enough money to live comfortably for the rest of his life.
-- Jeff wants to be able to get more information related to big decisions affecting his life and family
+* Jeff wants to be able to retire around Age 65 with enough money to live comfortably for the rest of his life.
+* Jeff wants to be able to get more information related to big decisions affecting his life and family
 
 ### End Goals
 
-- Jeff wants to continuously improve his programming skills and knowledge of personal finance
-- Jeff wants an easy to model and project the future performance of his portfolios
-- Jeff wants to see the algorithms and calculations behind the analysis of his investments
+* Jeff wants to continuously improve his programming skills and knowledge of personal finance
+* Jeff wants an easy to model and project the future performance of his portfolios
+* Jeff wants to see the algorithms and calculations behind the analysis of his investments
 
 ### Experience Goals
 
-- Jeff wants to be able to easily and quickly see the performance of his investments
-- Jeff wants to be able to alter the parameters of the analysis to see how it affects the performance of his investments
+* Jeff wants to be able to easily and quickly see the performance of his investments
+* Jeff wants to be able to alter the parameters of the analysis to see how it affects the performance of his investments
 
 ## Fears
 
-- Jeff does not want to waste time on a product that does not work or is not easy to use
-- Jeff does not want to make risky moves with his investments that could potentially cause him to lose money
-- Jeff is concerned that the product will sell his data to third parties to target advertisements towards him.
+* Jeff does not want to waste time on a product that does not work or is not easy to use
+* Jeff does not want to make risky moves with his investments that could potentially cause him to lose money
+* Jeff is concerned that the product will sell his data to third parties to target advertisements towards him.
+
+## User Stories
+
+* As a programmer, I want to add support for new investment types so that I can use the application to more thoroughly analyze my investments.
+* As a programmer, I want to add support for new analysis methods so that I can get more choice in my analysis.
+* As a programmer, I want to be able to alter existing algorithms so that I can finely customize the analysis to my needs.
+* As a programmer, I want to be able to remove existing algorithms or investments so that I can remove algorithms/investment that I do not need or are outdated.
