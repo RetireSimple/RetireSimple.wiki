@@ -41,6 +41,13 @@ James wakes up at around 6:30 am to get ready for the day. He drives 15 minutes 
 * Is worried that he will continue working for a lot longer than expected
 * Is scared that work will consume his life
 
+## User Stories
+
+* As a user planning for retirement, I want to be able to input as much as I can of my financial portfolio so that I can get as accurate of a retirement analysis as possible
+* As a user planning for retirement, I want to be able to see what risks I can take so that I better plan what my retirement looks like
+* As a user planning for retirement, I want to be able to get as accurate of an analysis as possible, so that I can see if I need to change my lifestyle or investments to ensure that my retirement looks the way that I desire it to be. 
+* As a user planning for retirement, I want to be able to see how my retirement analysis is being calculated, so that I can ensure that the model I am looking at is relatively accurate.
+
 # Persona 2: Common User (Already Retired)
 
 ## Key Facts
