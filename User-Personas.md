@@ -45,7 +45,7 @@ James wakes up at around 6:30 am to get ready for the day. He drives 15 minutes 
 
 * As a user planning for retirement, I want to be able to input as much as I can of my financial portfolio so that I can get as accurate of a retirement analysis as possible
 * As a user planning for retirement, I want to be able to see what risks I can take so that I better plan what my retirement looks like
-* As a user planning for retirement, I want to be able to get as accurate of an analysis as possible, so that I can see if I need to change my lifestyle or investments to ensure that my retirement looks the way that I desire it to be. 
+* As a user planning for retirement, I want to be able to get as accurate of an analysis as possible, so that I can see if I need to change my lifestyle or investments to ensure that my retirement looks the way that I desire it to be.
 * As a user planning for retirement, I want to be able to see how my retirement analysis is being calculated, so that I can ensure that the model I am looking at is relatively accurate.
 
 # Persona 2: Common User (Already Retired)
@@ -92,6 +92,7 @@ Michael gets up late, around 9 am with his wife. He spends most of his day in hi
 * Outliving his savings
 
 ## User Stories
+
 * As a customer, I want to be able to add and remove investment types to my portfolio so the application can better analyze my investments.
 * As a customer, I want the option to choose between a variety of the most up-to-date analysis methods.
 * As a customer, I want to be able to easily compare portfolios against one another.
