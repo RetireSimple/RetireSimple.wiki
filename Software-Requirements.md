@@ -43,12 +43,12 @@
 
 ## Usability/User Interaction
 
-*The software should be web-based
-*The software should enable user to select investment types and investment vehicles to add to their portfolio
-*The software should enable user to create multiple portfolios for different analysis
-*The software should be able to display transparent details of analysis to user
-*The software should enable user to define detailed parameter of an investment
-*The software should generate monthly analysis for user to view and modify
+* The software should be web-based
+* The software should enable user to select investment types and investment vehicles to add to their portfolio
+* The software should enable user to create multiple portfolios for different analysis
+* The software should be able to display transparent details of analysis to user
+* The software should enable user to define detailed parameter of an investment
+* The software should generate monthly analysis for user to view and modify
 
 
 ## TODO- Security/Architecture
