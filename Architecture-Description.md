@@ -1,3 +1,9 @@
+# Tools 
+
+- Database: MariaDB
+- Backend: C# (.NET 6), using ASP.NET, other libraries unknown
+- Frontend: NodeJS w/ Typescript, using ReactJS
+
 # Block Diagram
 
 ![Block Diagram](img/block.png)
