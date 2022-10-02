@@ -29,8 +29,18 @@
       * The latter is recommended for investment vehicles that are similar to existing investment vehicles.
       * It should be noted that investment vehicle modules cannot be classified as investement modules, and vice versa. By design all classes extending `InvestmentVehicle` contains a list of `Investment` objects, and thus, an `Investment` object cannot be an `InvestmentVehicle` object.
       * Investment vehicle modules do not have specific restrictions on what data they can store, but all data in the investment vehicle module must be serializable to JSON **except** for the conatined `Investment` objects. This will be handled through a referential ID.
-  * Analysis modules
+  * Analysis modules represent different types of analysis strategies.
+    * Analysis modules must explicitly extend a subclass of the `AnalysisStrategy`. *They will be referred to as **Analysis Modules** for clarity*
+      * To clarify the rule about extension: this is to ensure that the analysis is only used for the type of investment that it can be used for. This provides some semantic guarantees about the types of possible data we can apply the analysis to.
+      * Analysis modules must be compatible with the investment module types they are designed to work with. For example, an analysis module that extends `StockAnalysisStrategy` must be compatible with `StockInvestment` and all modules that extend it.
+      * Analysis modules do not have specific restrictions on what data they can store, but all data in the analysis module must be serializable to JSON.
+* The framework will always guarantee a minimum base set of modules that cannot be removed to guarantee minimum system functionality. These modules are described in the [Base System Modules](#base-system-modules) section.
+  * While these modules cannot be removed, they can be altered if desired at the risk of breaking dependent modules. This may make sense in some cases such as for modeling investments in completely different markets.
+* Multiple versions of the same module can be used by the framework at the same time, however versioning will not be done by an explicit field. Because the name of the module must be unique, including a version identifier in the module name is the mechanism by which this is possible.
+* Adding/Removing/Updating modules cannot be done at runtime. This is to ensure that the system is not in an inconsistent state. The system must be restarted to apply changes to the modules.
 
-* TODO- Base System Modules
-* TODO- Usability/User Interaction
-* TODO- Security/Architecture
+## Base System Modules
+
+## TODO- Usability/User Interaction
+
+## TODO- Security/Architecture
