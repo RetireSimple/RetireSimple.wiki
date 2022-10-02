@@ -52,3 +52,5 @@
 
 
 ## TODO- Security/Architecture
+* The software should encrypt all personal information related to the user
+* The software should encrypt all financial information related to the user 
