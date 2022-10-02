@@ -37,7 +37,7 @@
 * The framework will always guarantee a minimum base set of modules that cannot be removed to guarantee minimum system functionality. These modules are described in the [Base System Modules](#base-system-modules) section.
   * While these modules cannot be removed, they can be altered if desired at the risk of breaking dependent modules. This may make sense in some cases such as for modeling investments in completely different markets.
 * Multiple versions of the same module can be used by the framework at the same time, however versioning will not be done by an explicit field. Because the name of the module must be unique, including a version identifier in the module name is the mechanism by which this is possible.
-* Adding/Removing/Updating modules cannot be done at runtime. This is to ensure that the system is not in an inconsistent state. The system must be restarted to apply changes to the modules.
+* Adding/Removing/Updating modules cannot be done at runtime. This is to ensure that the system is not in an inconsistent state. The system must be recompiled and restarted to apply changes to the modules.
 
 ## Base System Modules
 
