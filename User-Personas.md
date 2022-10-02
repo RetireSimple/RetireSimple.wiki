@@ -150,3 +150,56 @@ Jeff wakes up around 7 am each morning to get ready for the day and, then heads 
 * As a programmer, I want to add support for new analysis methods so that I can get more choices in my analysis.
 * As a programmer, I want to be able to alter existing algorithms so that I can finely customize the analysis to my needs.
 * As a programmer, I want to be able to remove existing algorithms or investments so that I can remove algorithms/investments that I do not need or are outdated.
+
+# Persona 4: Common User (Retiring Early)
+
+## Key Facts
+
+Name: Chandler Jones
+
+Age: 35
+
+Job: Business Owner
+
+Children: One child
+
+Relationship: Married 
+
+Education: None
+
+## Day in the Life
+
+Chandler wakes up at around 6:00 am to get ready for the day. He drives for an hour to go to his downtown office. After arriving at the office he does some setup for the days work in his office. Chandler's work day varies, but it is often comprised of meeting with clients to discuss their needs, meeting with his managers to ensure that they are doing their jobs and that the company is doing well, and looking into new revenue streams for his company. After a good day of work, he will go home and look into different forms of philanthropy that he can invest in. Every once in a while, he reviews his assets and financial records to look at how long his money would last him into retirement so that he can be a part of his child's life and dedicate himself to philanthropy. 
+## Goals
+
+### Life Goals
+
+* Wants to explore the world
+* Wants to make the world a better place
+
+### End Goals
+
+* Wants to save up enough money for retirement
+* Wants to get an accurate depiction of what his retirement could look like
+* Wants to see his kids grow up
+* Wants his business to continually grow
+* Wants his family to be well off for generations to come
+
+### Experience Goals
+
+* Wants to impact the world in a positive way with his work
+
+## Fears
+
+* Is worried that he won't see his kid grow up
+* Is worried that he will lose his money
+* Is scared that his work will have no meaning 
+* Is scared that work will consume his life
+
+## User Stories
+
+* As a user planning for retirement, I want to be able to input as much as I can of my financial portfolio so that I can get as accurate of a retirement analysis as possible
+* As a user planning for retirement, I want to find more passive forms of income so that I don't have to work as much
+* As a user planning for retirement, I want to be able to see what risks I can take so that I better plan what my retirement looks like
+* As a user planning for retirement, I want to be able to get as accurate of an analysis as possible, so that I can see if I need to change my lifestyle or investments to ensure that my retirement looks the way that I desire it to be.
+* As a user planning for retirement, I want to be able to see how my retirement analysis is being calculated, so that I can ensure that the model I am looking at is relatively accurate.
