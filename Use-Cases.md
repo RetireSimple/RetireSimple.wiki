@@ -1,4 +1,4 @@
-TODO Add as completed 
+TODO Add as completed
 
 # USE CASE
 
@@ -8,10 +8,9 @@ Actor: User
 
 Precondition: User is at selecting investments page
 
-
 Basic Flow:
 
-1. User selects an investment type 
+1. User selects an investment type
 2. System displays investment data page for input
 3. User input required data
 4. User select confirm
