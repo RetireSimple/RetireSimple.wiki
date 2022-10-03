@@ -50,7 +50,7 @@
 * The software should enable user to define detailed parameter of an investment
 * The software should generate monthly analysis for user to view and modify
 
-
 ## TODO- Security/Architecture
+
 * The software should encrypt all personal information related to the user
-* The software should encrypt all financial information related to the user 
+* The software should encrypt all financial information related to the user

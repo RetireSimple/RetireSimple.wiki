@@ -163,13 +163,14 @@ Job: Business Owner
 
 Children: One child
 
-Relationship: Married 
+Relationship: Married
 
 Education: None
 
 ## Day in the Life
 
-Chandler wakes up at around 6:00 am to get ready for the day. He drives for an hour to go to his downtown office. After arriving at the office he does some setup for the days work in his office. Chandler's work day varies, but it is often comprised of meeting with clients to discuss their needs, meeting with his managers to ensure that they are doing their jobs and that the company is doing well, and looking into new revenue streams for his company. After a good day of work, he will go home and look into different forms of philanthropy that he can invest in. Every once in a while, he reviews his assets and financial records to look at how long his money would last him into retirement so that he can be a part of his child's life and dedicate himself to philanthropy. 
+Chandler wakes up at around 6:00 am to get ready for the day. He drives for an hour to go to his downtown office. After arriving at the office he does some setup for the days work in his office. Chandler's work day varies, but it is often comprised of meeting with clients to discuss their needs, meeting with his managers to ensure that they are doing their jobs and that the company is doing well, and looking into new revenue streams for his company. After a good day of work, he will go home and look into different forms of philanthropy that he can invest in. Every once in a while, he reviews his assets and financial records to look at how long his money would last him into retirement so that he can be a part of his child's life and dedicate himself to philanthropy.
+
 ## Goals
 
 ### Life Goals
@@ -193,7 +194,7 @@ Chandler wakes up at around 6:00 am to get ready for the day. He drives for an h
 
 * Is worried that he won't see his kid grow up
 * Is worried that he will lose his money
-* Is scared that his work will have no meaning 
+* Is scared that his work will have no meaning
 * Is scared that work will consume his life
 
 ## User Stories
@@ -203,3 +204,46 @@ Chandler wakes up at around 6:00 am to get ready for the day. He drives for an h
 * As a user planning for retirement, I want to be able to see what risks I can take so that I better plan what my retirement looks like
 * As a user planning for retirement, I want to be able to get as accurate of an analysis as possible, so that I can see if I need to change my lifestyle or investments to ensure that my retirement looks the way that I desire it to be.
 * As a user planning for retirement, I want to be able to see how my retirement analysis is being calculated, so that I can ensure that the model I am looking at is relatively accurate.
+
+# Persona 5: Programmer (Foreign Markets)
+
+## Key Facts
+
+Name: Hans Greubenhofer
+
+Age: 45
+
+Job: Data Scientist
+
+Education: BS in Computer Science, Masters in Microeconomics
+
+Family: Married
+
+Hobbies/Interests: Studying the economy
+
+Location: Frankfurt, Germany
+
+## Day in the Life
+
+Hans wakes up at 10am each morning as a bulk part of his job as an economic data scientist usually happens after the stock market in Frankfurt closes. He spends the morning working on his personal projects and then heads to his office at 2pm. He spends the rest of the day working on his job and then heads home around 8pm. He spends the rest of the evening with his wife and then pursues his research and makes models of the economy until around 1am. Sometimes, he will use this research to make financial decisions for both himself and his wife, but is often paranoid about risk and will tend to abstain from such practices. As a data scientist, Hans tends to be skeptical about any analysis from third party software and will often try to recreate the analysis himself to ensure that the analysis is accurate.
+
+## Goals
+
+### Life Goals
+
+* Hans wants to be able somewhat early at age 60 with enough money to live comfortably for the rest of his life.
+* Hans wants to make sure that his wife can retire at a similar time to him with the same amount of finaincial security.
+
+### End Goals
+
+* Hans wants to continue improving his analysis of the economy and financial markets
+* Hans wants to be able to contribute his analysis to the public so that others can benefit from his work
+
+### Experience Goals
+
+* Hans wants to be able to easily and quickly see the performance of his investments
+* Hans wants an easy way to construct, alter, and verify the analysis of his investments
+
+## Fears
+
+* Hans is concerned that his analysis will not be able to accurately model portfolios of his native market, as some research is performed on different foreign exchanges.
