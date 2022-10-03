@@ -1,4 +1,4 @@
-# Tools 
+# Tools
 
 - Database: MariaDB
 - Backend: C# (.NET 6), using ASP.NET, other libraries unknown
@@ -6,7 +6,7 @@
 
 # Block Diagram
 
-![Block Diagram](img/block.png)
+![Block Diagram](img/refined_arch.jpg)
 
 # Domain Class UML
 
