@@ -41,6 +41,16 @@
 
 ## Base System Modules
 
+Analysis modules
+*common investments: fixed, stocks, bonds, pensions
+*investment vehicles: after-tax investment account, IRA, RIRA, 401k, 401b, 457 
+*Stretch investment types: TODO
+Most users would know enough to tweak the particular investment types with parameters. 
+Solid core with capability to add additional modules. 
+The analysis of that could also be simple to start but easy to replace over time. 
+Investment, analysis, and display modules are to be expandable. They are to be replaceable with modules that are more-complex without compromising the core system.
+
+
 ## Usability/User Interaction
 
 * The software should be web-based
