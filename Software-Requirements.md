@@ -42,9 +42,9 @@
 ## Base System Modules
 
 Analysis modules
-*common investments: fixed, stocks, bonds, pensions
-*investment vehicles: after-tax investment account, IRA, RIRA, 401k, 401b, 457 
-*Stretch investment types: TODO
+* Common investments: fixed, stocks, bonds, pensions
+* Investment vehicles: after-tax investment account, IRA, RIRA, 401k, 401b, 457 
+* Stretch investment types: TODO
 Most users would know enough to tweak the particular investment types with parameters. 
 Solid core with capability to add additional modules. 
 The analysis of that could also be simple to start but easy to replace over time. 
