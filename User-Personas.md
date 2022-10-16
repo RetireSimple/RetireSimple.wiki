@@ -41,6 +41,12 @@ James wakes up at around 6:30 am to get ready for the day. He drives 15 minutes 
 * Is worried that he will continue working for a lot longer than expected
 * Is scared that work will consume his life
 
+## User Scenario
+
+At his age, James is becoming more involved in managing his retirement assets. He will often launch RetireSimple once a week to quickly update the current values of his holdings, then trigger a new analysis without changing any parameters. He may choose to look at individual investment analysis if he thinks there is something he should pay attention to, but often will exit the program once that is done.
+
+James will occasionally try and do a comparison between two different analysis methods and opens two instances of the application to perform this task. Usually, he duplicates the portfolio so that the allocation of his assets remain identical but changes his analysis expectations based on his perception of the future economy.
+
 ## User Stories
 
 * As a user planning for retirement, I want to be able to input as much as I can of my financial portfolio so that I can get as accurate of a retirement analysis as possible
