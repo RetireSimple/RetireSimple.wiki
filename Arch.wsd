@@ -1,4 +1,4 @@
-@startuml "Overall Block Diagram"
+@startuml "UML V1"
 
 skinparam Linetype ortho
 package investment{
@@ -123,7 +123,139 @@ FixedInvestment <.... FixedAnalysisStrategy
 BondInvestment <...... BondAnalysisStrategy
 PensionInvestment <...... PensionAnalysisStrategy
 RestrictedInvestmentVehicle <........ RestrictedInvestmentVehicleAnalysisStrategy
+@enduml
 
 
+@startuml "UML V2"
+
+skinparam Linetype ortho
+package investment{
+	interface Investment{
+		#investmentId: int
+		+generateAnalysis()
+	}
+
+	abstract StockInvestment{
+		#StockAnalysisStrategy strategy
+	}
+
+	abstract FixedInvestment{
+		#FixedAnalysisStrategy strategy
+	}
+	abstract BondInvestment{
+		#BondAnalysisStrategy strategy
+	}
+	abstract PensionInvestment{
+		#PensionAnalysisStrategy strategy
+	}
+
+	abstract RestrictedInvestmentVehicle{
+		#RestrictedInvestmentVehicleAnalysisStrategy strategy
+	}
+
+	class IndexFundInvestment
+}
+
+package analysis{
+	abstract AnalysisStrategy
+
+	abstract StockAS
+	abstract FixedAS
+	abstract BondAS
+	abstract PensionAS
+	abstract RestrictedInvestmentVehicleAS
+}
+
+StockAS --|> AnalysisStrategy
+FixedAS--|> AnalysisStrategy
+BondAS --|> AnalysisStrategy
+PensionAS --|> AnalysisStrategy
+RestrictedInvestmentVehicleAS --|> AnalysisStrategy
+
+Investment <|-- StockInvestment
+Investment <|-- FixedInvestment
+Investment <|-- BondInvestment
+Investment <|-- PensionInvestment
+Investment <|-- RestrictedInvestmentVehicle
+
+StockInvestment <|-- IndexFundInvestment
+
+package investmentvehicle{
+	abstract InvestmentVehicle{
+		#investmentVehicleId: int
+		#List<Investment> investments
+		+{abstract} generateAnalysis()
+	}
+
+	class Vehicle401k
+	class VehicleIRA
+	class VehicleRothIRA
+
+	InvestmentVehicle <|-- Vehicle401k
+	InvestmentVehicle <|--- VehicleIRA
+	InvestmentVehicle <|--- VehicleRothIRA
+}
+
+package userdata {
+
+	class Profile {
+		"User Info"
+		-List<Portfolio> portfolios
+	}
+
+	class Portfolio{
+		"Analysis Params (ie. Inflation)"
+		-investments: List<Investment>
+		-investmentVehicles: List<InvestmentVehicle>
+		-expenses: List<Expense>
+		-transfers: List<Transfer>
+		+generateFullAnalysis()
+	}
+
+	abstract class Expense{
+		#Amount:double
+		+getAmount(): double
+		+{abstract} getExpenseDates(): List<Date>
+	}
+
+	class OneTimeExpense extends Expense{
+		#Date date
+		+getExpenseDates(): List<Date>
+	}
+
+	class RecurringExpense extends Expense{
+		#Date startDate
+		#Date endDate
+		#int frequency
+		+getExpenseDates(): List<Date>
+	}
+
+	class Transfer{
+		#date: Date
+		#Amount:double
+		#fromInvestmentId: int
+		#toInvestmentId: int
+	}
+
+}
+
+Portfolio <."*" InvestmentVehicle
+Portfolio <....."*" Investment
+Profile <.."*" Portfolio
+Portfolio <.."*" Expense
+Portfolio <.."*" Transfer
+
+StockInvestment <... StockAS
+FixedInvestment <.... FixedAS
+BondInvestment <...... BondAS
+PensionInvestment <...... PensionAS
+RestrictedInvestmentVehicle <........ RestrictedInvestmentVehicleAS
+
+package model{
+	class InvestmentModel{
+		investmentId: int
+
+	}
+}
 
 @enduml
