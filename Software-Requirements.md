@@ -58,11 +58,13 @@
 
 ## Base System Modules
 
-Analysis modules
+Analysis modules without inflation
+* Common Investments: Stock, Fixed, Bond, Pension
+* Investment Vehicle: 401K, IRA, Roth IRA
+All analysis modules with inflation (stretch goal) 
+* Common Investments: Restricted Investment Vehicle
+* Investment vehicles: after-tax investment account, RIRA, 401b, 457
 
-* Common investments: fixed, stocks, bonds, pensions
-* Investment vehicles: after-tax investment account, IRA, RIRA, 401k, 401b, 457
-* Stretch investment types: TODO
 
 Most users would know enough to tweak the particular investment types with parameters.
 Solid core with capability to add additional modules.
