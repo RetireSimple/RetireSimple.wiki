@@ -61,6 +61,7 @@
 Analysis modules without inflation
 * Common Investments: Stock, Fixed, Bond, Pension
 * Investment Vehicle: 401K, IRA, Roth IRA
+
 All analysis modules with inflation (stretch goal) 
 * Common Investments: Restricted Investment Vehicle
 * Investment vehicles: after-tax investment account, RIRA, 401b, 457
