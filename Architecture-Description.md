@@ -1,3 +1,15 @@
+# Design Rationale
+
+RetireSimple is designed to allow for extensiblilty from the open-source community and for different execution environments. Loosely speaking, the design is based on the following:
+
+- Separatable Layers to support different execution/deployment models
+	- This separation also means that a different Relational DBMS can be used with the backend
+- Extensible framework core to allow for easy addition of new types of investments, investment vehicles, and analysis.
+- Designed around single users, but with the ability to support multiple users in the future through containerization.
+- Simple for non-technical users to use, but extensible for technical users to add new features.
+
+Admittedly, some of these are tall orders in any project and successfully implementing such an project requires the architecture to fit this constraint in not only structure but also tooling and implementation.
+
 # Tools
 
 - Database: MariaDB
@@ -10,4 +22,4 @@
 
 # Domain Class UML
 
-![Overall Block Diagram](https://www.plantuml.com/plantuml/png/bLPDR-8m43tZNs71fTqLrQwq9uHGgRgLa2eLqMxlRfY0HR1Pswb0RF_xZfqu98v32-AGpBnvys7FJ6wrOShasupsdzv1iIoZTvbCDlIUivLYspuXUiF5Zk4pVUG2p647L2gpbcJ7aWrR0UNY7RJPWZ17GdfS650fIu3EQl9URt22pPOZD38e_Bu2WLuDJ0NB3fhhgslI-q0MzgQDOecXpmQZ2PYSp5iy6sk_Eb1TFWG43tmFou30oSuIdEplf0ZDhUYBrdCGcaiH49JIhwQmG5l54rFFunNMFCd0qPtHV-8YoPZMU51Bs3_azJm9QltvifBZM0ifv6qTMGiGdCWPVQoyxPAUGLnG3vjdgqRZVyDXHnPnR3oZE3QQNHpQbMaSVKdMv0IfPLix_b0VT55Bt-oIbhhL1Yt4cUW92Q8hB6AtDZAJtgj6gUv7l8juA3sDgS4ZrsPyCflK-BKTOqVF_K6x9bhHQYNrhny_Du5ejfW6aeKqQoiblLR0HGKQP77Ci47_2SOxhFL-ha4jcM7qMAKmLpBbQ6gBrl-3UgndAlluDdHbckDsI6N6vOJk_AEkrw02E0PV9pgtEqRJAmutbZ5Z1c_CjUEjLNj4mxDe0ifKshXIuU2mt-65h42_YrUdmbCKEWNbTI_b-wI-hHxoBElSM4MI9QUxMTEjp8KPBMN-XhVPyPX2TdKzeYTnunQPak4U_McBS-7Ojqczc4y2NlWMIZ25lG6nRBgtDXGFqRl-6l42abmfBbQVKhjFYFk2lv0WphzZ0z5KmTySH7AuA01VUUV8XZ-YdZGiw21LSZkBV5yCZ8o8qGV-gsj8npVzR_tsL6WWxA-98huHneMcGZVjhAfCkAtmEKP67Fhhs471B2w2wzX1pRbSvd4JNqAj8Lt1knRHcQ7jRT7weiL4o2tU7lmW_Gy0 "Overall Block Diagram")
+(TODO Being updated)

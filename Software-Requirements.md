@@ -16,6 +16,21 @@
 
 # Software Requirements
 
+## Architecture
+
+* The software shall have separatable layers such that each layer could be deployed on separate machines/servers and still communicates as intended.
+* At configuration time, the software shall allow for the use of different relational database management systems (RDBMS) to be used.
+* At design time, the software framework shall allow for the simple addition of new types of investments
+  * This extension can be on top of an existing investment type or by creating a completely new type
+* At design time, the software framework shall allow for the simple addition of new types of investment vehicles
+  * This extension can be on top of an existing investment vehicle type or by creating a completely new type
+* At design time, the software framework shall allow for the simple addition of new types of analysis
+  * This extension can be on top of an existing analysis type or by creating a completely new type.
+* The software shall ensure that specific analyses are dependent on the type of investment and investment vehicle
+* The software shall be designed to be used by a single user, but could be modified to support multiple users
+* The software shall be designed to be used by non-technical users, but could be modified to support technical users
+  * When adding a new type of investment or investment vehicle, the software shall not require an update to the database schema.
+
 ## Programmability
 
 * The framework should be designed to be easily extensible and programmable in modules.
@@ -39,29 +54,42 @@
 * Multiple versions of the same module can be used by the framework at the same time, however versioning will not be done by an explicit field. Because the name of the module must be unique, including a version identifier in the module name is the mechanism by which this is possible.
 * Adding/Removing/Updating modules cannot be done at runtime. This is to ensure that the system is not in an inconsistent state. The system must be recompiled and restarted to apply changes to the modules.
 
+
+
 ## Base System Modules
 
 Analysis modules
+
 * Common investments: fixed, stocks, bonds, pensions
-* Investment vehicles: after-tax investment account, IRA, RIRA, 401k, 401b, 457 
+* Investment vehicles: after-tax investment account, IRA, RIRA, 401k, 401b, 457
 * Stretch investment types: TODO
 
-Most users would know enough to tweak the particular investment types with parameters. 
-Solid core with capability to add additional modules. 
-The analysis of that could also be simple to start but easy to replace over time. 
+Most users would know enough to tweak the particular investment types with parameters.
+Solid core with capability to add additional modules.
+The analysis of that could also be simple to start but easy to replace over time.
 Investment, analysis, and display modules are to be expandable. They are to be replaceable with modules that are more-complex without compromising the core system.
-
 
 ## Usability/User Interaction
 
-* The software should be web-based
+* The software shall allow for the creation of user profiles.
+  * User profiles will contain relevant information related to that person such as age, expected retirement age, etc.
+  * User profiles will contain a list of portfolios that are associated with that user.
+* The software shall allow for the modification of data in a user profile.
+* The software shall allow for the deletion of a user profile.
 * The software should enable user to select investment types and investment vehicles to add to their portfolio
 * The software should enable user to create multiple portfolios for different analysis
 * The software should be able to display transparent details of analysis to user
 * The software should enable user to define detailed parameter of an investment
 * The software should generate monthly analysis for user to view and modify
 
-## TODO- Security/Architecture
+* The software shall allow the user to create transfers between investments
+  * The software shall require the investments that are modified by the transfer to exist in the system.
+* The software shall allow the user to create transfers between investment vehicles
+  * The software shall require the investment vehicles that are modified by the transfer to exist in the system.
+
+
+
+## Security
 
 * The software should encrypt all personal information related to the user
 * The software should encrypt all financial information related to the user

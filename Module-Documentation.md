@@ -13,7 +13,7 @@ public abstract class InvestmentBase {
 
 	public abstract void ResolveAnalysisDelegate(string analysisType);
 	public abstract InvestmentModel InvokeAnalysis();
-	}
+}
 ```
 
 Some explanation of these properties/methods:
