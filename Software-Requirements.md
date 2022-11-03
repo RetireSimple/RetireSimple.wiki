@@ -50,7 +50,7 @@
       * Analysis modules must be compatible with the investment module types they are designed to work with. For example, an analysis module that extends `StockAnalysisStrategy` must be compatible with `StockInvestment` and all modules that extend it.
       * Analysis modules do not have specific restrictions on what data they can store, but all data in the analysis module must be serializable to JSON.
 * The framework will always guarantee a minimum base set of modules that cannot be removed to guarantee minimum system functionality. These modules are described in the [Base System Modules](#base-system-modules) section.
-  * While these modules cannot be removed, they can be altered if desired at the risk of breaking dependent modules. This may make sense in some cases such as for modeling investments in completely different markets.
+  * While these modules cannot be removed, they can be altered if desired at the risk of breaking dependent modules. This may make sense in some cases such as for modeling inv:estments in completely different markets.
 * Multiple versions of the same module can be used by the framework at the same time, however versioning will not be done by an explicit field. Because the name of the module must be unique, including a version identifier in the module name is the mechanism by which this is possible.
 * Adding/Removing/Updating modules cannot be done at runtime. This is to ensure that the system is not in an inconsistent state. The system must be recompiled and restarted to apply changes to the modules.
 
@@ -69,13 +69,57 @@ Investment, analysis, and display modules are to be expandable. They are to be r
 
 ## Usability/User Interaction
 
+### User Profiles
+
 * The software shall allow for the creation of user profiles.
   * User profiles will contain relevant information related to that person such as age, expected retirement age, etc.
   * User profiles will contain a list of portfolios that are associated with that user.
 * The software shall allow for the modification of data in a user profile.
 * The software shall allow for the deletion of a user profile.
-* The software should enable user to select investment types and investment vehicles to add to their portfolio
-* The software should enable user to create multiple portfolios for different analysis
+
+### Portfolios
+
+* The software shall allow users to create portfolios
+	* Portfolios will contain a list of investments
+	* Portfolios will contain a list of investment vehicles
+	* Portfolios will contain a list of expenses
+	* Portfolios will contain a list of transfers
+	* ~Portfolios will contain a set of default analysis parameters~
+* The software shall allow users to modify details of a portfolio
+* The software shall allow users to delete portfolios from their profile
+
+### Investments
+
+* The software shall allow users to add investments to portfolios
+* The software shall allow users to modify investments in portfolios
+* The software shall allow users to delete investments in portfolios
+* The software shall allow users to add investments to investment vehicles
+* The software shall allow users to modify investments in investment vehicles 
+* The software shall allow users to delete investments in investment vehicles
+
+### Investment Vehicles
+
+
+* The software shall allow users to add investment vehicles to portfolios
+* The software shall allow users to modify investment vehicles in portfolios
+* The software shall allow users to delete investment vehicles in portfolios
+
+### Analysis
+
+* The software shall be able to display transparent details of analysis to user
+* The software shall enable user to define detailed parameter of an investment
+* The software shall generate monthly analysis for user to view and modify
+
+### Expenses
+
+* The software shall allow the user to add exoenses to a portfolio
+	* Expenses can be set to apply once or to be recurring over a specific interval
+	* Expenses can only deduct a fixed amount from the total value of the portfolio
+* The software shall allow the user to modify expenses in a portfolio
+* The software shall allow the user to delete expenses in a portfolio
+
+### Transfers
+
 * The software should be able to display transparent details of analysis to user
 * The software should enable user to define detailed parameter of an investment
 * The software should generate monthly analysis for user to view and modify
@@ -84,7 +128,6 @@ Investment, analysis, and display modules are to be expandable. They are to be r
   * The software shall require the investments that are modified by the transfer to exist in the system.
 * The software shall allow the user to create transfers between investment vehicles
   * The software shall require the investment vehicles that are modified by the transfer to exist in the system.
-
 
 
 ## Security
