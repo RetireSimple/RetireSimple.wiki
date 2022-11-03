@@ -45,8 +45,11 @@ There are a couple of reasons behind this decision:
 
 # Block Diagram
 
-![Block Diagram](img/refined_arch.jpg)
+The following block diagram shows the general architecture of the application:
 
-# Domain Class UML
+![Block Diagram](img/arch.png)
 
-(TODO Being updated)
+
+# Domain UML
+
+![Domain UML](img/ClassDiagram1.png)
