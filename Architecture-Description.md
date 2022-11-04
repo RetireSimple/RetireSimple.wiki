@@ -47,7 +47,7 @@ There are a couple of reasons behind this decision:
 
 The following block diagram shows the general architecture of the application:
 
-![Block Diagram](img/arch.png)
+![Block Diagram](img/RetireSimple_Architecture-Light.png#gh-light-mode-only)![Block Diagram](img/RetireSimple_Architecture-Dark.png#gh-dark-mode-only)
 
 
 # Domain UML
