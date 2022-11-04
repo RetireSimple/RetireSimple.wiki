@@ -94,13 +94,17 @@ Investment, analysis, and display modules are to be expandable. They are to be r
 * The software shall allow users to modify investments in portfolios
 * The software shall allow users to delete investments in portfolios
 * The software shall allow users to add investments to investment vehicles
-* The software shall allow users to modify investments in investment vehicles 
+* The software shall allow users to modify investments in investment vehicles
 * The software shall allow users to delete investments in investment vehicles
 
 ### Investment Vehicles
 
 
 * The software shall allow users to add investment vehicles to portfolios
+  * Investment vehicles will contain a list of investments
+  * The analysis for an investment vehicle will perform the analysis for each investment in the investment vehicle and aggregate the results, then apply tax calculations.
+  * Investment vehicles will have an optional field that defines an amount that will be contributed to the vehicle each year.
+    * Should this field have a value greater than zero, then fields that define a percentage of the contribution that gotes to a specific type of investment.
 * The software shall allow users to modify investment vehicles in portfolios
 * The software shall allow users to delete investment vehicles in portfolios
 
@@ -108,7 +112,10 @@ Investment, analysis, and display modules are to be expandable. They are to be r
 
 * The software shall be able to display transparent details of analysis to user
 * The software shall enable user to define detailed parameter of an investment
-* The software shall generate monthly analysis for user to view and modify
+* Analysis will be constrained to monthly intervals for values
+* Analysis will account for a living expense that will deduct from the total value of the portfolio each month after the user's specified retirement age
+* Investment/Investment Vehicle analysis will include expenses/transfers in the resulting model
+  * This inclusion does not have to occur during the initial model simulation, but can be applied afterward.
 
 ### Expenses
 
