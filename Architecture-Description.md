@@ -63,4 +63,12 @@ Below are the class diagrams for each section of the domain layer:
 
 ### Model Section
 
+# Domain Layer
+
 ![Domain UML](img/ClassDiagram1.png)
+
+One of the key features of RetireSimple as a project is the flexibility of the domain layer. Fundamentally speaking, it is separated between the "model" and " controller" sections, making the design of the layer similar to an MVC design sans view. The analysis functionality is split between the two sections of the domain as the controllers manage the data querying and the model represents the results from said analysis.
+
+## Class Diagrams
+
+Below are the class diagrams for each section
