@@ -54,11 +54,10 @@
 * Multiple versions of the same module can be used by the framework at the same time, however versioning will not be done by an explicit field. Because the name of the module must be unique, including a version identifier in the module name is the mechanism by which this is possible.
 * Adding/Removing/Updating modules cannot be done at runtime. This is to ensure that the system is not in an inconsistent state. The system must be recompiled and restarted to apply changes to the modules.
 
-
-
 ## Base System Modules
 
 Analysis modules without inflation
+
 * Common Investments: Stock, Fixed, Bond, Pension
 * Investment Vehicle: 401K, IRA, Roth IRA, RIRA, 401b, 457, after-tax investment account
 
@@ -80,18 +79,18 @@ Investment, analysis, and display modules are to be expandable. They are to be r
 ### Portfolios
 
 * The software shall allow users to create portfolios
-	* Portfolios will contain a list of investments
-	* Portfolios will contain a list of investment vehicles
-	* Portfolios will contain a list of expenses
-	* Portfolios will contain a list of transfers
-	* ~Portfolios will contain a set of default analysis parameters~
+  * Portfolios will contain a list of investments
+  * Portfolios will contain a list of investment vehicles
+  * Portfolios will contain a list of expenses
+  * Portfolios will contain a list of transfers
+  * ~Portfolios will contain a set of default analysis parameters~
 * The software shall allow users to modify details of a portfolio
 * The software shall allow users to delete portfolios from their profile
 
 ### Investments
 
 * The software shall allow users to add investments to portfolios
-	* Investments must reference a specific investment module to determine the available data fields and type of analysis that can be performed on the investment.
+  * Investments must reference a specific investment module to determine the available data fields and type of analysis that can be performed on the investment.
 * The software shall allow users to modify investments in portfolios
 * The software shall allow users to delete investments in portfolios
 * The software shall allow users to add investments to investment vehicles
@@ -124,9 +123,9 @@ Investment, analysis, and display modules are to be expandable. They are to be r
 ### Expenses
 
 * The software shall allow the user to add expenses to a portfolio
-	* Expenses can be set to apply once or to be recurring over a specific interval
-	* Expenses can only deduct a fixed amount from the total value of the portfolio
-	* Expenses must deduct from an investment or investment vehicle. If the expense is deducted from an investment vehicle, then the expense will be deducted from the total value of the investment vehicle.
+  * Expenses can be set to apply once or to be recurring over a specific interval
+  * Expenses can only deduct a fixed amount from the total value of the portfolio
+  * Expenses must deduct from an investment or investment vehicle. If the expense is deducted from an investment vehicle, then the expense will be deducted from the total value of the investment vehicle.
 * The software shall allow the user to modify expenses in a portfolio
 * The software shall allow the user to delete expenses in a portfolio
 
@@ -136,7 +135,6 @@ Investment, analysis, and display modules are to be expandable. They are to be r
   * The software shall require the investments that are modified by the transfer to exist in the system.
 * The software shall allow the user to create transfers between investment vehicles
   * The software shall require the investment vehicles that are modified by the transfer to exist in the system.
-
 
 ## Security
 

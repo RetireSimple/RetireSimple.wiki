@@ -38,4 +38,3 @@ The following is currently considered to be "out of scope" for this project:
 - Financial planning tools (i.e. budgeting, etc.)
 
 Despite these items being out of scope, they may be considered in the future. The open-source focus of this project will also allow for the community to create these features if they are desired.
-

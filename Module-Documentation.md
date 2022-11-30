@@ -92,9 +92,6 @@ TODO - Update this may change???
 
 ## Adding Investment Vehicle Modules
 
-
-
-
 # Visualization Modules
 
 NOTE this will not be documented until the frontend has been more elaborated upon

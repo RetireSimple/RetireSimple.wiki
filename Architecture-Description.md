@@ -3,7 +3,7 @@
 RetireSimple is designed to allow for extensiblilty from the open-source community and for different execution environments. Loosely speaking, the design is based on the following:
 
 - Separatable Layers to support different execution/deployment models
-	- This separation also means that a different Relational DBMS can be used with the backend
+  - This separation also means that a different Relational DBMS can be used with the backend
 - Extensible framework core to allow for easy addition of new types of investments, investment vehicles, and analysis.
 - Designed around single users, but with the ability to support multiple users in the future through containerization.
 - Simple for non-technical users to use, but extensible for technical users to add new features.
@@ -32,14 +32,13 @@ Given some of these considerations, we have made the following toolchain decisio
 - Frontend: NodeJS w/ Typescript, using ReactJS
 
 There are a couple of reasons behind this decision:
+
 - Given the backend has to perform double duty with both handling web-requests and performing calculations, we need to have good support for asynchronous operations to improve performance. C#/.NET is a good choice for this given its task-based asynchronous programming model.
   - This decision was also influenced by the maturity of ASP.NET Core and Entity Framework Core, which are both well-supported and well-documented frameworks. They are also cross platform and open-source which is a huge boon for our project to use.
   - We are also aware that C#/.NET has known interoperability with dedicated mathematics programming languages (MATLAB) that could be integrated by any programmer should they want to use that for their analysis.
 - The database choices here are influenced by the serverless requirement of the project. Generally speaking, it is not optimal to run a SQL Server CE or other RDBMS each time the application is run in a serverless configuration; Including SQLite as a default option is much lighter while still maintaining the desired functionality of our data layer. However, we also want to support a more robust RDBMS for those who want to run the application on a server, so we opted to include MariaDB given the popularity of MySQL and the fact that MariaDB is a drop-in replacement for MySQL.
 - Because the domain layer should be able to communicate with any data layer (i.e. connect to different RDBMSes), a model-first approach would make sense such that we abstract the different behaviors that different RDBMSes have. This is where Entity Framework Core comes in, which is a well-supported ORM that can be used to generate the models from the database and then use those models to interact with the database.
   - A consideration with any ORM is the performance impact it has on the application, but given that the amound of data we expect to get queried is relatively small, the performance impact should be negligible.
-
-
 
 # Block Diagram
 
@@ -49,11 +48,9 @@ The following block diagram shows the general architecture of the application:
 
 The application relies on Entity Framework's provider system to abstract the data model across different types of RDBMSes. This allowsfor the data layer being swapped and supporting the extensibility requirements. The communication between the domain and presentation layers are done through HTTP API requests via ASP.NET Core's web server, as the application could still function as a serverless application by hosting both the frontend and backend using the same server instance.
 
-~~There is active consideration into packaging the serverless instance into a single executable through [Electron](https://www.electronjs.org/) and using IPC/RPC to communicate between the frontend and backend. This is a low priortiy issue as of this writing**~~ **\[EDIT: See [#50](https://github.com/rhit-westeraj/RetireSimple/pull/50)\]**
-
+~~There is active consideration into packaging the serverless instance into a single executable through [Electron](https://www.electronjs.org/) and using IPC/RPC to communicate between the frontend and backend. This is a low priortiy issue as of this writing**~~**\[EDIT: See [#50](https://github.com/rhit-westeraj/RetireSimple/pull/50)\]**
 
 # Domain Layer
-
 
 One of the key features of RetireSimple as a project is the flexibility of the domain layer. Fundamentally speaking, it is separated between the "model" and " controller" sections, making the design of the layer similar to an MVC design sans view. The analysis functionality is split between the two sections of the domain as the controllers manage the data querying and the model represents the results from said analysis.
 
