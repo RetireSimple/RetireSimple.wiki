@@ -91,6 +91,7 @@ Investment, analysis, and display modules are to be expandable. They are to be r
 ### Investments
 
 * The software shall allow users to add investments to portfolios
+	* Investments must reference a specific investment module to determine the available data fields and type of analysis that can be performed on the investment.
 * The software shall allow users to modify investments in portfolios
 * The software shall allow users to delete investments in portfolios
 * The software shall allow users to add investments to investment vehicles
@@ -98,7 +99,6 @@ Investment, analysis, and display modules are to be expandable. They are to be r
 * The software shall allow users to delete investments in investment vehicles
 
 ### Investment Vehicles
-
 
 * The software shall allow users to add investment vehicles to portfolios
   * Investment vehicles will contain a list of investments
@@ -116,20 +116,21 @@ Investment, analysis, and display modules are to be expandable. They are to be r
 * Analysis will account for a living expense that will deduct from the total value of the portfolio each month after the user's specified retirement age
 * Investment/Investment Vehicle analysis will include expenses/transfers in the resulting model
   * This inclusion does not have to occur during the initial model simulation, but can be applied afterward.
+* The software should be able to display transparent details of analysis to user
+* The software should enable user to define detailed parameter of an investment
+* The software should generate monthly analysis for user to view and modify
+* The software shall allow for investments and investment vehicles to override the default profile options.
 
 ### Expenses
 
-* The software shall allow the user to add exoenses to a portfolio
+* The software shall allow the user to add expenses to a portfolio
 	* Expenses can be set to apply once or to be recurring over a specific interval
 	* Expenses can only deduct a fixed amount from the total value of the portfolio
+	* Expenses must deduct from an investment or investment vehicle. If the expense is deducted from an investment vehicle, then the expense will be deducted from the total value of the investment vehicle.
 * The software shall allow the user to modify expenses in a portfolio
 * The software shall allow the user to delete expenses in a portfolio
 
 ### Transfers
-
-* The software should be able to display transparent details of analysis to user
-* The software should enable user to define detailed parameter of an investment
-* The software should generate monthly analysis for user to view and modify
 
 * The software shall allow the user to create transfers between investments
   * The software shall require the investments that are modified by the transfer to exist in the system.

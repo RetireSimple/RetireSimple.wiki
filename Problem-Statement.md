@@ -26,3 +26,16 @@ RetireSimple will be:
 - Data analysis allows for user-defined parameters
 - Retirement models can account for planned movement of assets as defined by the user
 - Produces models based on a monthly time step over an expected lifespan
+
+## Out of Scope
+
+The following is currently considered to be "out of scope" for this project:
+
+- Retirement Planning for other markets (i.e. EU or Asian)
+- Formally packaged executable using Electron or similar
+- Automatic data collection of investments (such as through APIs)
+- Financial advisory features (i.e. suggesting specific investments)
+- Financial planning tools (i.e. budgeting, etc.)
+
+Despite these items being out of scope, they may be considered in the future. The open-source focus of this project will also allow for the community to create these features if they are desired.
+

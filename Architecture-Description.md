@@ -47,10 +47,20 @@ The following block diagram shows the general architecture of the application:
 
 ![Block Diagram(Light)](img/RetireSimple_Architecture-Light.png#gh-light-mode-only)![Block Diagram(Dark)](img/RetireSimple_Architecture-Dark.png#gh-dark-mode-only)
 
-The application relies on Entity Framework's provider system to abstract the data model across different types of RDBMSes. This allowsfor the data layer being swapped and supporting the extensibility requirements. The communication between the domain and presentation layers are done through HTTP API requests via ASP.NET Core's web server, as the application could still function as a serverless application by hosting both the frontend and backend using the same server instance. **There is active consideration into packaging the serverless instance into a single executable through [Electron](https://www.electronjs.org/) and using IPC/RPC to communicate between the frontend and backend. This is a low priortiy issue as of this writing**
+The application relies on Entity Framework's provider system to abstract the data model across different types of RDBMSes. This allowsfor the data layer being swapped and supporting the extensibility requirements. The communication between the domain and presentation layers are done through HTTP API requests via ASP.NET Core's web server, as the application could still function as a serverless application by hosting both the frontend and backend using the same server instance.
 
-One of the project's primary
+~~There is active consideration into packaging the serverless instance into a single executable through [Electron](https://www.electronjs.org/) and using IPC/RPC to communicate between the frontend and backend. This is a low priortiy issue as of this writing**~~ **\[EDIT: See [#50](https://github.com/rhit-westeraj/RetireSimple/pull/50)\]**
 
-# Domain UML
+
+# Domain Layer
+
+
+One of the key features of RetireSimple as a project is the flexibility of the domain layer. Fundamentally speaking, it is separated between the "model" and " controller" sections, making the design of the layer similar to an MVC design sans view. The analysis functionality is split between the two sections of the domain as the controllers manage the data querying and the model represents the results from said analysis.
+
+## Class Diagrams
+
+Below are the class diagrams for each section of the domain layer:
+
+### Model Section
 
 ![Domain UML](img/ClassDiagram1.png)
