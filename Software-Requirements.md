@@ -9,10 +9,14 @@
 # Features
 
 * System has the option to track current and future balances in current dollars
-* System produces models that are transparent and lists assumptions
-* System tracks data of financial assests related to retirement
+* System predictive models are accurate and transparent 
+* System models list all assumptions
+* System tracks data of financial assets related to retirement
 * System integrates user-defined parameters in calculations
 * System accounts for future user investment
+* System accounts for future and present value
+* System allows user to add an investment type
+* System has an expandable analysis engine 
 
 # Software Requirements
 
