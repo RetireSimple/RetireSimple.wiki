@@ -87,7 +87,7 @@ Investment, analysis, and display modules are to be expandable. They are to be r
   * Portfolios will contain a list of investment vehicles
   * Portfolios will contain a list of expenses
   * Portfolios will contain a list of transfers
-  * ~Portfolios will contain a set of default analysis parameters~
+  * Portfolios will contain a set of default analysis parameters
 * The software shall allow users to modify details of a portfolio
 * The software shall allow users to delete portfolios from their profile
 
