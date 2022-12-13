@@ -131,6 +131,13 @@ The steps for extending an existing investment type are similar to the steps for
 3. `ResolveAnalysisDelegate` should support any analysis types that are supported by the base class on top of the extending class.
 4. A separate discriminator configuration must be added in the `InvestmentBaseConfiguration.Configure()` method for the new class.
 
+### Video Example
+
+Here is a recorded (uncut) meeting of our team going through the process of implementing a module. There are some portions that are more about C#, EF, and the design of the project, but it is very informative and does encompass the entire process.
+
+[![Example Video](https://i9.ytimg.com/vi_webp/8s_-rRPOyjk/mq2.webp)](https://youtu.be/8s_-rRPOyjk)
+
+
 # Analysis Modules
 
 In essence, analysis modules are methods that have an investment module type as a parameter and return an `InvestmentModel` object. This allows for a great deal of flexibility in allowing for new analysis methods to be implemented for specific investment types. Investment Modules will define a delegate type so that analysis modules matching the delegate signature can be used for that investment type.
