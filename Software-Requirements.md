@@ -1,10 +1,14 @@
 # Needs
 
-* Distrust issue of existing proprietary tools
-* Current tools do not utilize all relevant factors
-* Current tools cannot easily acquire data
-* Current tools control details and control assumptions made by the system
-* Software follows financial regulation/privacy laws
+1. Current retirement planners are closed-source software
+2. Distrust issue of existing proprietary tools
+3. Current tools do not utilize user investment portfolio details
+4. Current tools do not consider future contributions and investments
+5. Current tools control details and control assumptions made by the system
+6. Software follows financial regulation/privacy laws
+7. Current tools do not allow users to explicitly include investment portfolio details
+8. Current tools do not allow users to specify details and find out about their investments
+
 
 # Features
 
