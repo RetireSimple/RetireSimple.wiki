@@ -32,6 +32,7 @@
 
 
 # Software Requirements
+(Format (F1) indicating a link to Feature 1.)
 
 ## Architecture
 
@@ -44,8 +45,8 @@
 * At design time, the software framework shall allow for the simple addition of new types of analysis
   * This extension can be on top of an existing analysis type or by creating a completely new type.
 * The software shall ensure that specific analyses are dependent on the type of investment and investment vehicle
-* The software shall be designed to be used by a single user, but could be modified to support multiple users
-* The software shall be designed to be used by non-technical users, but could be modified to support technical users
+* The software shall be designed to be used by a single user but could be modified to support multiple users
+* The software shall be designed to be used by non-technical users but could be modified to support technical users
   * When adding a new type of investment or investment vehicle, the software shall not require an update to the database schema.
 
 ## Programmability
@@ -70,16 +71,20 @@
   * While these modules cannot be removed, they can be altered if desired at the risk of breaking dependent modules. This may make sense in some cases such as for modeling inv:estments in completely different markets.
 * Multiple versions of the same module can be used by the framework at the same time, however versioning will not be done by an explicit field. Because the name of the module must be unique, including a version identifier in the module name is the mechanism by which this is possible.
 * Adding/Removing/Updating modules cannot be done at runtime. This is to ensure that the system is not in an inconsistent state. The system must be recompiled and restarted to apply changes to the modules.
+* Easily extensible and replaceable front-end framework containing user interface and presentation of analysis results
+  * The framework will support replacing both the user interface and results presentation module. 
+  * Front end communications with the backend are to be handled by backend Controllers and HTTP requests from the front-end.
+  * Frontend considerations in regards to structure HERE
 
 ## Base System Modules
 
 Analysis modules without inflation
 
-* Common Investments: Stock, Fixed, Bond, Pension
-* Investment Vehicle: 401K, IRA, Roth IRA, RIRA, 401b, 457, after-tax investment account
+* Common Investments: Stock, Fixed, Bond, Pension, Social Security
+* Investment Vehicle: 401K, IRA, Roth IRA, RIRA, 401b, 457, after-tax investment account, pre-tax vehicles
 
 Most users would know enough to tweak the particular investment types with parameters.
-Solid core with capability to add additional modules.
+Solid core with the capability to add additional modules.
 The analysis of that could also be simple to start but easy to replace over time.
 Investment, analysis, and display modules are to be expandable. They are to be replaceable with modules that are more-complex without compromising the core system.
 
@@ -88,7 +93,7 @@ Investment, analysis, and display modules are to be expandable. They are to be r
 ### User Profiles
 
 * The software shall allow for the creation of user profiles.
-  * User profiles will contain relevant information related to that person such as age, expected retirement age, etc.
+  * User profiles will contain relevant information related to that person such as age, expected retirement age, marriage status, risk tolerance, date-of-birth, etc.
   * User profiles will contain a list of portfolios that are associated with that user.
 * The software shall allow for the modification of data in a user profile.
 * The software shall allow for the deletion of a user profile.
@@ -103,6 +108,7 @@ Investment, analysis, and display modules are to be expandable. They are to be r
   * Portfolios will contain a set of default analysis parameters
 * The software shall allow users to modify details of a portfolio
 * The software shall allow users to delete portfolios from their profile
+* The software shall allow users to copy details from an existing portfolio (After creating a new portfolio the user shall be able to duplicate and adjust an existing portfolio)
 
 ### Investments
 
@@ -152,8 +158,16 @@ Investment, analysis, and display modules are to be expandable. They are to be r
   * The software shall require the investments that are modified by the transfer to exist in the system.
 * The software shall allow the user to create transfers between investment vehicles
   * The software shall require the investment vehicles that are modified by the transfer to exist in the system.
+* The software shall incorporate investment transfers in any resulting analysis.
 
 ## Security
 
 * The software should encrypt all personal information related to the user
-* The software should encrypt all financial information related to the user
+* The software should encrypt all financial information related to the user 
+  * Similarly, this may not be worth encrypting all financial information as that’s pretty much everything being stored. If it’s a subset of the DB, identify the subset. 
+* Logins?
+  * Will there be logins of any kind? 
+  * will one be able to access the information w/o a login and circumvent the encryption you’re specifying?
+  * What personal information is stored and what is then encrypted? I would suggest only encrypting that information which is somewhat sensitive like date of birth and income (unless the whole DB is encrypted).
+
+
