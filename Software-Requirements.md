@@ -86,7 +86,7 @@ Analysis modules without inflation
 Most users would know enough to tweak the particular investment types with parameters.
 Solid core with the capability to add additional modules.
 The analysis of that could also be simple to start but easy to replace over time.
-Investment, analysis, and display modules are to be expandable. They are to be replaceable with modules that are more-complex without compromising the core system.
+Investment, analysis, and display modules are to be expandable. They are to be replaceable with modules that are more complex without compromising the core system.
 
 ## Usability/User Interaction
 
@@ -106,7 +106,7 @@ Investment, analysis, and display modules are to be expandable. They are to be r
   * Portfolios will contain a list of expenses
   * Portfolios will contain a list of transfers
   * Portfolios will contain a set of default analysis parameters
-* The software shall allow users to modify details of a portfolio
+* The software shall allow users to modify the details of a portfolio
 * The software shall allow users to delete portfolios from their profile
 * The software shall allow users to copy details from an existing portfolio (After creating a new portfolio the user shall be able to duplicate and adjust an existing portfolio)
 
@@ -132,15 +132,16 @@ Investment, analysis, and display modules are to be expandable. They are to be r
 
 ### Analysis
 
-* The software shall be able to display transparent details of analysis to user
-* The software shall enable user to define detailed parameter of an investment
+* The software shall be able to display transparent details of analysis to the user
+* The software shall enable the user to define detailed parameters of an investment
 * Analysis will be constrained to monthly intervals for values
-* Analysis will account for a living expense that will deduct from the total value of the portfolio each month after the user's specified retirement age
-* Investment/Investment Vehicle analysis will include expenses/transfers in the resulting model
-  * This inclusion does not have to occur during the initial model simulation, but can be applied afterward.
-* The software should be able to display transparent details of analysis to user
-* The software should enable user to define detailed parameter of an investment
-* The software should generate monthly analysis for user to view and modify
+* Analysis will account for a living expense 
+  * The living expense will deduct from the total value of the portfolio each month after the user's specified retirement age
+* Investment/Investment Vehicle analysis shall include expenses/transfers in the resulting model
+  * This inclusion does not have to occur during the initial model simulation but can be applied afterward
+* The software should be able to display transparent details of analysis to the user
+* The software should enable the user to define detailed parameters of an investment
+* The software should generate a monthly analysis for a user to view and modify
 * The software shall allow for investments and investment vehicles to override the default profile options.
 
 ### Expenses
@@ -155,19 +156,15 @@ Investment, analysis, and display modules are to be expandable. They are to be r
 ### Transfers
 
 * The software shall allow the user to create transfers between investments
-  * The software shall require the investments that are modified by the transfer to exist in the system.
+  * The software shall require the investments that are modified by the transfer to existing in the system.
 * The software shall allow the user to create transfers between investment vehicles
-  * The software shall require the investment vehicles that are modified by the transfer to exist in the system.
+  * The software shall require the investment vehicles that are modified by the transfer to existing in the system.
 * The software shall incorporate investment transfers in any resulting analysis.
 
 ## Security
 
-* The software should encrypt all personal information related to the user
+* The software shall encrypt all personal information related to the user
+  * Will be documented further in our threat model and protection plan (accounting for personal information)
 * The software should encrypt all financial information related to the user 
-  * Similarly, this may not be worth encrypting all financial information as that’s pretty much everything being stored. If it’s a subset of the DB, identify the subset. 
-* Logins?
-  * Will there be logins of any kind? 
-  * will one be able to access the information w/o a login and circumvent the encryption you’re specifying?
-  * What personal information is stored and what is then encrypted? I would suggest only encrypting that information which is somewhat sensitive like date of birth and income (unless the whole DB is encrypted).
-
+  * Will be documented further in our threat model and protection plan (accounting for user input portfolio details)
 
