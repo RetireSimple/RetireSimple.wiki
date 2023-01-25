@@ -1,4 +1,4 @@
-* [Home.md](Home.md)
+* [Home](Home.md)
 * [Software Requirements](requirements-gathering/Software-Requirements.md)
   * [Problem Statement](requirements-gathering/Problem-Statement.md)
   * [Needs/Features Mapping](requirements-gathering/Needs-Features-Map.md)
