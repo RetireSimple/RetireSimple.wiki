@@ -137,7 +137,6 @@ Here is a recorded (uncut) meeting of our team going through the process of impl
 
 [![Example Video](https://i9.ytimg.com/vi_webp/8s_-rRPOyjk/mq2.webp)](https://youtu.be/8s_-rRPOyjk)
 
-
 # Analysis Modules
 
 In essence, analysis modules are methods that have an investment module type as a parameter and return an `InvestmentModel` object. This allows for a great deal of flexibility in allowing for new analysis methods to be implemented for specific investment types. Investment Modules will define a delegate type so that analysis modules matching the delegate signature can be used for that investment type.
