@@ -127,4 +127,4 @@ Investment, analysis, and display modules are to be expandable. They are to be r
 
 ## Security
 
-* See [Threat Model](Threat-Model.md)
+* See [Threat Model](Threat-Model)

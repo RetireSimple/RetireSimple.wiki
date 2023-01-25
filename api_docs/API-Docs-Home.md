@@ -8,12 +8,12 @@ To make some method signatures shorter but still convey the purpose of the types
 using OptionsDict = Dictionary<string,string>
 ```
 
-[Engine API Docs](Engine-API-Docs.md)
+[Engine API Docs](Engine-API-Docs)
 
-[Investment Module Docs](Investment-Module.md)
+[Investment Module Docs](Investment-Module)
 
-[Analysis Module Docs](Analysis-Module.md)
+[Analysis Module Docs](Analysis-Module)
 
-[Investment Vehicle Module Docs](Investment-Vehicle-Module.md)
+[Investment Vehicle Module Docs](Investment-Vehicle-Module)
 
-[Frontend Extensions](Frontend-Extension-Documentation.md)
+[Frontend Extensions](Frontend-Extension-Documentation)
