@@ -4,7 +4,7 @@ Current retirement planning software lacks transparency and modularity, which pr
 
 ## Description
 
-Currently, most tools related to planning for retirement make generic assumptions that do not represent the user’s best interest. These tools also lack transparency of how they perform analysis and likely are engineered to advertise financial products. While other open-source tools do exist, they are focused on financial auditing and portfolio management without providing methods to model future performance.
+Currently, most tools related to planning for retirement make generic assumptions that do not represent the user’s best interests. These tools also lack transparency of how they perform analysis and likely are engineered to advertise financial products. While other open-source tools do exist, they are focused on financial auditing and portfolio management without providing methods to model future performance.  This tool allows a user to tune parameters and add functionality to better match their situation and have a completely open view of how the analysis is performed.  
 
 ## Success Criteria
 
