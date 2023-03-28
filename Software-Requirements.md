@@ -45,7 +45,7 @@
 Analysis modules without inflation
 
 * Common Investments: Stock, Fixed, Bond, Pension, Social Security
-* Investment Vehicle: 401K, IRA, Roth IRA, RIRA, 401b, 457, after-tax investment account, pre-tax vehicles
+* Investment Vehicle: 401K, IRA, Roth IRA, 401b, 457, after-tax investment account, pre-tax vehicles
 
 Most users would know enough to tweak the particular investment types with parameters.
 Solid core with the capability to add additional modules.
