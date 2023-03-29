@@ -2,6 +2,21 @@
 
 The idea behind this wiki page is to explain the general decisions made related to how RetireSimple was designed as a framework and an application. As a developer, it may provide some use with understanding how to extend or integrate RetireSimple. If you simply want explanations of how to integrate or extend the project, see [Integrating with RetireSimple](Using-or-Extending-RetireSimple)
 
+# Block Diagram
+
+The following block diagram shows the general architecture of the application:
+
+![Block Diagram(Light)](img/RetireSimple_Architecture-Light.png#gh-light-mode-only)
+![Block Diagram(Dark)](img/RetireSimple_Architecture-Dark.png#gh-dark-mode-only)
+
+The application relies on Entity Framework's provider system to abstract the data model across different types of RDBMSes. This allows for the data layer being swapped and supporting the extensibility requirements. The communication between the domain and presentation layers are done through HTTP API requests via ASP.NET Core's web server, as the application could still function as a serverless application by hosting both the frontend and backend using the same server instance.
+
+The color-coding of the block diagram is used to indicate separate components or explicit sections of the architecture. Because of this, we are able to decompose the overall software into three main components: The engine, the backend, and the frontend. The responsibilities of these components can be defined as follows:
+
+- The ***Engine*** (`RetireSimple.Engine`) serves as the core of RetireSimple and provides the data storage, analysis, and core domain logic of the application. This is also the framework component that will accept easy extension for adding new investments, analysis, or other features. This loose coupling with other architecture components allows it to be **integrated as a library** into any solution with minimal dependencies.
+- The ***Backend***  (`RetireSimple.Backend`) is a REST API wrapper for the Engine that allows communication with other components or softwares via HTTP requests. Because of this, the actual bulk of the Backend comes from the Engine; the Backend **simply provides validation of inputs and then calls the Engine to do the respective action**.
+- The ***Frontend*** (`RetireSimple.Frontend`) is a web application that acts as a client for the Backend. It shows how the Engine can be leveraged to provide results that is much more accessible to end users, so it can be considered **a client of the Engine that processes its outputs to a human-readable form**.
+
 # Design Rationale
 
 RetireSimple is designed to allow for extensibility from the open-source community and for different execution environments. Loosely speaking, the design is based on the following:
@@ -43,18 +58,3 @@ There are a couple of reasons behind this decision:
 - The database choices here are influenced by the serverless requirement of the project. Generally speaking, it is not optimal to run a SQL Server CE or other RDBMS each time the application is run in a serverless configuration; Including SQLite as a default option is much lighter while still maintaining the desired functionality of our data layer. However, we also want to support a more robust RDBMS for those who want to run the application on a server, so we opted to include MariaDB given the popularity of MySQL and the fact that MariaDB is a drop-in replacement for MySQL.
 - Because the domain layer should be able to communicate with any data layer (i.e. connect to different RDBMSes), a model-first approach would make sense such that we abstract the different behaviors that different RDBMSes have. This is where Entity Framework Core comes in, which is a well-supported ORM that can be used to generate the models from the database and then use those models to interact with the database.
   - A consideration with any ORM is the performance impact it has on the application, but given that the amount of data we expect to get queried is relatively small, the performance impact should be negligible.
-
-# Block Diagram
-
-The following block diagram shows the general architecture of the application:
-
-![Block Diagram(Light)](img/RetireSimple_Architecture-Light.png#gh-light-mode-only)
-![Block Diagram(Dark)](img/RetireSimple_Architecture-Dark.png#gh-dark-mode-only)
-
-The application relies on Entity Framework's provider system to abstract the data model across different types of RDBMSes. This allows for the data layer being swapped and supporting the extensibility requirements. The communication between the domain and presentation layers are done through HTTP API requests via ASP.NET Core's web server, as the application could still function as a serverless application by hosting both the frontend and backend using the same server instance.
-
-The color-coding of the block diagram is used to indicate separate components or explicit sections of the architecture. Because of this, we are able to decompose the overall software into three main components: The engine, the backend, and the frontend. The responsibilities of these components can be defined as follows:
-
-- The ***Engine*** (`RetireSimple.Engine`) serves as the core of RetireSimple and provides the data storage, analysis, and core domain logic of the application. This is also the framework component that will accept easy extension for adding new investments, analysis, or other features. This loose coupling with other architecture components allows it to be **integrated as a library** into any solution with minimal dependencies.
-- The ***Backend***  (`RetireSimple.Backend`) is a REST API wrapper for the Engine that allows communication with other components or softwares via HTTP requests. Because of this, the actual bulk of the Backend comes from the Engine; the Backend **simply provides validation of inputs and then calls the Engine to do the respective action**.
-- The ***Frontend*** (`RetireSimple.Frontend`) is a web application that acts as a client for the Backend. It shows how the Engine can be leveraged to provide results that is much more accessbile to end users, so it can be considered **a client of the Engine that processes its outputs to a human-readable form**.

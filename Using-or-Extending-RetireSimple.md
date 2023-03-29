@@ -30,4 +30,12 @@ If you choose to use `RetireSimple.Backend` or it's code as a reference, there i
 
 # Extending RetireSimple
 
-We
+One of the core focuses of RetireSimple was its ability to be flexible while having a fairly solid core to work under. We use the notion of "modules" and detail how you can implement your own in the following Wiki Pages:
+
+- [Investment Types](Investment-Module)
+- [Investment Analysis](Analysis-Module)
+- [Investment Vehicle Types](Investment-Vehicle-Module)
+
+If you want to extend RetireSimple and continue to use the provided frontend, this is also worth a read:
+
+- [Frontend Extensions](Frontend-Extension-Documentation)

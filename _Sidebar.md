@@ -4,7 +4,7 @@
   * [Needs/Features Mapping](Needs-Features-Map)
   * [User Personas](User-Personas)
   * [Threat Model](Threat-Model)
-* [Architecture Documentation](Architecture-Docs-Home)
+* Architecture Documentation
   * [Architecture Description](Architecture-Description)
   * [Using/Extending RetireSimple](Using-or-Extending-RetireSimple)
 * [API Documentation](API-Docs-Home)
