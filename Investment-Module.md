@@ -31,8 +31,8 @@ For clarification, we use the following terminology to identify
 
 Below are the common steps (in suggested order) to adding a new investment module:
 
-1. For any information that would bee needed to analyze an investment, create a C# property with the getter and setter retreiving/storing information in the `InvestmentData` dictionary. This ensures that the information is serialized/deserialized properly in the database.
-	- It is also recommeneded to add the `JsonIgnore` and `NotMapped` attributes to ensure that data isn't copied twice during JSON serialization or in the EF model. Those fields should be accessed as a key of the `InvestmentData` dictionary.
+1. For any information that would bee needed to analyze an investment, create a C# property with the getter and setter retrieving/storing information in the `InvestmentData` dictionary. This ensures that the information is serialized/deserialized properly in the database.
+	- It is also recommended to add the `JsonIgnore` and `NotMapped` attributes to ensure that data isn't copied twice during JSON serialization or in the EF model. Those fields should be accessed as a key of the `InvestmentData` dictionary.
 2. Add a field (not property) for a nullable `AnalysisDelegate` using this class as the generic type. This is the delegate that will be used to invoke the analysis module.
     - Similar to other properties that are added to this class, the `JsonIgnore` and `NotMapped` attributes should be added to this field. This prevents a separate issue related to serializing delegates.
 3. Implement a constructor with one parameter extending the base constructor, which setting the `InvestmentType` property to a unique value and calling `ResolveAnalysisDelegate` with the specified input parameter.
