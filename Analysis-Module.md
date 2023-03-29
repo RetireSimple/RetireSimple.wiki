@@ -4,7 +4,7 @@ In essence, analysis modules are methods that have an investment module type as 
 
 For a certain analysis module to work with a certain investment type, it must match the specific `AnalysisDelegate` signature for that investment class. This also means by basic OOP inheritance rules, that the analysis module must support subclasses of the investment type. This should not be a general problem but should be expected during implementation.
 
-Because Analysis modules must match the requisite `AnalysisDelegate` signature, all analysis modules must have a method dignature similar to the following:
+Because Analysis modules must match the requisite `AnalysisDelegate` signature, all analysis modules must have a method signature similar to the following:
 
 ```csharp
 	public static InvestmentModel AnalysisMethod(InvestmentType investment, OptionsDict options) {
@@ -16,14 +16,14 @@ Because Analysis modules must match the requisite `AnalysisDelegate` signature, 
 
 There are some important notes here that must be accounted for when implementing analysis modules:
 
-- `InvestmentModels` lose the information about which analysis was performed on them. The best way to access this information is to see the `AnalysisType` property of the investment reltated to the model
+- `InvestmentModels` lose the information about which analysis was performed on them. The best way to access this information is to see the `AnalysisType` property of the investment related to the model
 - All analysis delegates should only pass the required information for analysis either through the investment or through the `options` dictionary. A relevant example is when trying to account for expenses in the resulting model; The list of expense objects should be serialized and placed into the dictionary, and then the analysis method should deserialize it when needed.
 - All analysis modules should fully populate the `InvestmentModel` object. If the analysis module does not have a value for a property, it should be set to `null` or `0` as appropriate.
 - Each analysis module should target one investment module directly. However, caution should be taken as  any extending investment module would also be supported by the analysis module. This is purely a design contract and should be enforced by the developer.
 
 ## Adding Analysis Modules
 
-Because analysis modules are just methods, adding a new analysis module is fairly straightfoward:
+Because analysis modules are just methods, adding a new analysis module is fairly straight-forward:
 
 1. Create a new method that mathces the `AnalysisDelegate` signature for the investment type the analysis should support.
 2. Modify the `ResolveAnalysisDelegate` method in the investment type to support the new analysis module.

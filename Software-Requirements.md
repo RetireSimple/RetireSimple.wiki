@@ -1,6 +1,6 @@
 ## Architecture
 
-* The software shall have separatable layers such that each layer could be deployed on separate machines/servers and still communicates as intended.
+* The software shall have separable layers such that each layer could be deployed on separate machines/servers and still communicates as intended.
 * At configuration time, the software shall allow for the use of different relational database management systems (RDBMS) to be used.
 * At design time, the software framework shall allow for the simple addition of new types of investments
   * This extension can be on top of an existing investment type or by creating a completely new type

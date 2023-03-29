@@ -6,6 +6,7 @@
   * [Threat Model](Threat-Model)
 * [Architecture Documentation](Architecture-Docs-Home)
   * [Architecture Description](Architecture-Description)
+  * [Using/Extending RetireSimple](Using-or-Extending-RetireSimple)
 * [API Documentation](API-Docs-Home)
   * [Engine API Docs](Engine-API-Docs)
   * [Investment Modules](Investment-Module)
