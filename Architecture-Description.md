@@ -48,7 +48,8 @@ There are a couple of reasons behind this decision:
 
 The following block diagram shows the general architecture of the application:
 
-![Block Diagram(Light)](img/RetireSimple_Architecture-Light.png#gh-light-mode-only)![Block Diagram(Dark)](img/RetireSimple_Architecture-Dark.png#gh-dark-mode-only)
+![Block Diagram(Light)](img/RetireSimple_Architecture-Light.png#gh-light-mode-only)
+![Block Diagram(Dark)](img/RetireSimple_Architecture-Dark.png#gh-dark-mode-only)
 
 The application relies on Entity Framework's provider system to abstract the data model across different types of RDBMSes. This allows for the data layer being swapped and supporting the extensibility requirements. The communication between the domain and presentation layers are done through HTTP API requests via ASP.NET Core's web server, as the application could still function as a serverless application by hosting both the frontend and backend using the same server instance.
 
