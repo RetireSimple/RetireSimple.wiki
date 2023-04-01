@@ -15,6 +15,7 @@ All investment modules are expected to have the following:
   - ***This is used to create the analysis module at runtime. `AnalysisModule<>` is a generic delegate type that all analysis modules supporting a specific type of investment will match***
   - i.e., The `StockInvestment` class has the property `AnalysisMethod` with the type `AnalysisModule<StockInvestment>?`.
 - The class must have an `InvestmentModule` attribute associated with it. This attribute requires an argument which must be the name of the property that would hold the analysis module.
+  - ***The attribute serves as metadata to identify the class as an investment module, which is used by Entity Framework when it configures data mapping between the derived types of `Base.Investment`***
   - ***The argument to the attribute helps determine where to "mount" the analysis module at runtime***
   - i.e., The implementation of `StockInvestment` would set the analysis module to the `AnalysisMethod` property, so the attribute attached to the `StockInvestment` class would look like `[InvestmentModule(nameof(AnalysisMethod))]`
   - The use of the C# `nameof()` operator is recommended for resiliency.
@@ -36,68 +37,61 @@ Explanation aside, here are the rules and recommendations related to investment-
   - C# properties are very useful in setting custom behavior if needed for getters and setters. If the specific data cannot be directly cast or parsed into a `string` primitive, consider defining the mechanism in the getter and setter. More details can be found in the [C# Documentation](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/using-properties)
 - ***If you choose to create properties, make sure all properties have the `JsonIgnore` and `NotMapped` properties***, this ensures that there is no duplication in storage and object output.
 
-d
-
 # Adding Investment Modules
+
+Overall, creating an investment module is a very simple set of steps:
+
+1. Create a class that extends `RetireSimple.Engine.Data.Base.Investment`
+2. Give the class the `InvestmentModule` Attribute
+3. Create a nullable public property of type `AnalysisModule<T>`, where T is the same type as the class. Put the name of that property as an argument into the `InvestmentModule` attribute
+   1. It is also important to give that field the `JsonIgnore` and `NotMapped` attributes to prevent .NET from trying to serialize a method without knowing how to!
+4. Add as many properties that store/retrieve data from `InvestmentData` as needed to represent specific investment data
+5. Give the class a constructor requiring a `string` input and have it extend the `Base.Investment` constructor with a string argument
+6. Implement the `InvokeAnalysis()` method. This usually doesn't require additional logic and the implementation in the example is a general good start.
+
+Below is an abbreviated example of how we implemented a module representing stocks. Comments are used where clear to indicate which step that code is added:
 
 ```csharp
 //======================
 //StockInvestment.cs
 //=====================
-public class StockInvestment : InvestmentBase {
 
-	// Step 1. Add Relevant Data Properties
+[InvestmentModule(nameof(AnalysisMethod))]
+public class StockInvestment : Base.Investment {
+
+	//Step 4 - Add properties that work against InvestmentData
 	[JsonIgnore, NotMapped]
 	public decimal StockPrice {
-		get => decimal.Parse(this.InvestmentData["stockPrice"]);
-		set => this.InvestmentData["stockPrice"] = value.ToString();
+		get => decimal.Parse(InvestmentData["stockPrice"]);
+		set => InvestmentData["stockPrice"] = value.ToString();
 	}
 
-	/* ... */
-
-	//2. Add nullable field for typed AnalysisDelegate
 	[JsonIgnore, NotMapped]
-	public AnalysisDelegate<StockInvestment>? Analysis;
-
-	//3. Implement constructor extending base constructor
-	public StockInvestment(String analysisType) : base() {
-		InvestmentType = "StockInvestment";
-		ResolveAnalysisDelegate(analysisType);
+	public string StockTicker {
+		get => InvestmentData["stockTicker"];
+		set => InvestmentData["stockTicker"] = value;
 	}
 
-	//4. Implement ResolveAnalysisDelegate
-	public override void ResolveAnalysisDelegate(string analysisType) {
-		switch(analysisType) {
-			//Change Analysis to the correct delegate
-		}
-		//Overwrite The current Analysis Delegate Type
-		this.AnalysisType = analysisType;
-	}
+	//More fields can follow, this is just for example purposes...
 
-	//5. Implement InvokeAnalysis
-	public override InvestmentModel InvokeAnalysis(OptionsDict options) => Analysis(this, options);
-}
+	//Step 3: Create the property
+	[JsonIgnore, NotMapped]
+	public AnalysisModule<StockInvestment>? AnalysisMethod { get; set; }
 
+	//Step 5: Create an constructor taking a string, have it extend
+	//Investment.Base(string)
+	public StockInvestment(string analysisType) : base(analysisType) { }
 
-//======================
-//InvestmentBase.cs
-//=====================
-public class InvestmentBaseConfiguration : IEntityTypeConfiguration<InvestmentBase> {
-
-	/* ... */
-
-	public void Configure(EntityTypeBuilder<InvestmentBase> builder) {
-
-		/* ... */
-
-		//6. Add Discriminator Configuration
-		builder.HasDiscriminator(i => i.InvestmentType)
-				.HasValue<StockInvestment>("StockInvestment")
-				//More HasValue<>() calls should follow for each investment type;
-
-		/* ... */
-	}
+	//Step 6: Implement the InvokeAnalysis method
+	public override InvestmentModel InvokeAnalysis(OptionsDict options) =>
+		AnalysisMethod is not null
+		? AnalysisMethod(this, options)
+		: throw new InvalidOperationException("The specified investment has no specified analysis");
 }
 ```
 
-## Extending an Existing Investment Type
+## Extending Investment Modules
+
+Originally, the notion of creating "abstract" or simply extending an existing investment module was supported given the original design. However ***this practice is now discouraged as there is no easy testing process to ensure that the mechanisms used by Analysis Modules support such a practice***. This recommendation may change if there is testing or changes to support this type of design, but from a resilience standpoint the current stance is to not support this practice directly.
+
+The current recommendation is to simply create a new module that would contain the base and extended properties of the investment, and clone analysis modules for use with the extended type as needed. While this does increase code duplication, it is easier to determine if a misconfiguration error occurred by isolating faults to a single level of the `Base.Investment` inheritance tree.
