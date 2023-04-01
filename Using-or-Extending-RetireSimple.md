@@ -32,7 +32,7 @@ If you choose to use `RetireSimple.Backend` or it's code as a reference, there i
 
 One of the core focuses of RetireSimple was its ability to be flexible while having a fairly solid core to work under. We use the notion of "modules" and detail how you can implement your own in the following Wiki Pages:
 
-- [Investment Types](Investment-Module)
+- [Investment Types](Investment-Modules)
 - [Investment Analysis](Analysis-Modules)
 - [Investment Vehicle Types](Investment-Vehicle-Module)
 

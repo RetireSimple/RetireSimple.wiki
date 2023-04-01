@@ -9,7 +9,7 @@
   * [Using/Extending RetireSimple](Using-or-Extending-RetireSimple)
 * [API Documentation](API-Docs-Home)
   * [Engine API Docs](Engine-API-Docs)
-  * [Investment Modules](Investment-Module)
+  * [Investment Modules](Investment-Modules)
   * [Analysis Modules](Analysis-Modules)
   * [Investment Vehicle Modules](Investment-Vehicle-Module)
   * [Frontend Extensions](Frontend-Extension-Documentation)
