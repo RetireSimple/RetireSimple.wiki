@@ -10,6 +10,6 @@
 * [API Documentation](API-Docs-Home)
   * [Engine API Docs](Engine-API-Docs)
   * [Investment Modules](Investment-Module)
-  * [Analysis Modules](Analysis-Module)
+  * [Analysis Modules](Analysis-Modules)
   * [Investment Vehicle Modules](Investment-Vehicle-Module)
   * [Frontend Extensions](Frontend-Extension-Documentation)
