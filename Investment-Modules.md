@@ -1,5 +1,5 @@
 
-***NOTE: As of v1.2 of the engine, there are optimizations to how analysis modules are implemented. If you choose to work with a "legacy" version of this software, [see here for the legacy version of this documentation](Investment-Modules-Legacy-Implementation)***
+***NOTE: As of v1.2 of the engine, there are optimizations to how investment modules are implemented. If you choose to work with a "legacy" version of this software, [see here for the legacy version of this documentation](Investment-Modules-Legacy-Implementation)***
 
 One of the core types of modules are investment modules, which represent a single investment asset. They should not be confused with investment vehicles, which are a collection of investment modules and are described in the [Investment Vehicle Modules](Investment-Vehicle-Module.md) section.
 
