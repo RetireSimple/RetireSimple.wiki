@@ -9,6 +9,8 @@
   * [Using/Extending RetireSimple](Using-or-Extending-RetireSimple)
 * [API Documentation](API-Docs-Home)
   * [Engine API Docs](Engine-API-Docs)
+    * [API Reference](Engine-API-Reference)
+    * [Base Type Reference](Engine-Base-Type-Reference)
   * [Investment Modules](Investment-Modules)
   * [Analysis Modules](Analysis-Modules)
   * [Investment Vehicle Modules](Investment-Vehicle-Module)
