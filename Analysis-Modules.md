@@ -87,3 +87,4 @@ To some degree, this looks like a Decorator pattern, but this is very much not t
 - This "decoration" is decided at compile-time and cannot be changed during runtime.
 
 Regardless, this technique is very useful when trying to construct new analysis modules from existing ones while minimizing code duplication.
+

@@ -22,6 +22,8 @@ All investment modules are expected to have the following:
 - The module class must have a constructor that takes a string as a parameter, which calls the base constructor using that same parameter.
   - ***The string parameter is used by the API and Entity Framework to know which analysis module to attach when constructing the investment module***
   - i.e., the `StockInvestment` class has a constructor that looks like `public StockInvestment(string analysisType): base(analysisType){}`
+- The module class must have a overloaded constructor that takes in an `OptionsDict`. It is still required to call the `base` constructor but can use the value associated with the `"analysisType"` key in that dictionary.
+  - ***This constructor is used by `InvestmentApi` to create investments from Dictionary/JSON inputs. This gives more flexibility on how you initialize the investment (i.e. conditionally populating inputs)***
 
 ## Storing Investment-Related Data
 
@@ -47,7 +49,9 @@ Overall, creating an investment module is a very simple set of steps:
    1. It is also important to give that field the `JsonIgnore` and `NotMapped` attributes to prevent .NET from trying to serialize a method without knowing how to!
 4. Add as many properties that store/retrieve data from `InvestmentData` as needed to represent specific investment data
 5. Give the class a constructor requiring a `string` input and have it extend the `Base.Investment` constructor with a string argument
-6. Implement the `InvokeAnalysis()` method. This usually doesn't require additional logic and the implementation in the example is a general good start.
+6. Give the class another constructor that takes in an `OptionsDict`, which is used by the `InvestmentApi` to populate fields based on a list of fields.
+   - Because this is still a derived class, the constructor should still call the `base` string constructor, but you can pass in the value associated with the `analysisType` key, which is expected by the API.
+7. Implement the `InvokeAnalysis()` method. This usually doesn't require additional logic and the implementation in the example is a general good start.
 
 Below is an abbreviated example of how we implemented a module representing stocks. Comments are used where clear to indicate which step that code is added:
 
@@ -82,7 +86,14 @@ public class StockInvestment : Base.Investment {
 	//Investment.Base(string)
 	public StockInvestment(string analysisType) : base(analysisType) { }
 
-	//Step 6: Implement the InvokeAnalysis method
+	//Step 6: Create a constructor taking an OptionsDict for use by InvestmentApi
+	public StockInvestment(OptionsDict params)
+		: base(params["analysisType"]){
+			StockPrice = decimal.Parse(params.GetValueOrDefault(params["stockPrice"], "0"));
+			//And so on...
+	}
+
+	//Step 7: Implement the InvokeAnalysis method
 	public override InvestmentModel InvokeAnalysis(OptionsDict options) =>
 		AnalysisMethod is not null
 		? AnalysisMethod(this, options)

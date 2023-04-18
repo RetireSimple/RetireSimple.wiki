@@ -13,5 +13,6 @@
     * [Base Type Reference](Engine-Base-Type-Reference)
   * [Investment Modules](Investment-Modules)
   * [Analysis Modules](Analysis-Modules)
+    * [Analysis Presets](Analysis-Presets)
   * [Investment Vehicle Modules](Investment-Vehicle-Module)
   * [Frontend Extensions](Frontend-Extension-Documentation)
